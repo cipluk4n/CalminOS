@@ -1,5 +1,12 @@
 
 ---
+## App/Tools
+1. Zen Browser
+2. Obisidian
+3. Morgen
+4. Zen Pomodoro
+5. Others applets
+
 ## Needed
 1. Virtual machine.
 2. File iso linux mint cinnamon. You can get it from [here](https://www.linuxmint.com/edition.php?id=326).
